@@ -1,4 +1,28 @@
-## Hi there 👋
+👋 Hi, I'm Ruan Jordaan
+
+🎓 3rd Year Software Engineering Student at Belgium Campus iTversity
+
+🌱 Passionate about the ever evolving aspects of software and being able to learn new skills.
+
+💼 Seeking internship/graduate opportunities in software development 
+
+🚀 Tech Stack
+
+Programming: HTML, CSS, Javascript, C#, Python, Java
+Tools: Git, Power BI, MongoDB, PostgreSQL
+Cloud: Azure
+Frameworks: Node.js, .Net
+
+📂 Projects
+
+[Events booking platform](https://github.com/Rivan-Maritz/WPR381_Booking_Website)
+[Inventory Management System](https://github.com/donspret/PRG-381)
+[Diabates Detection System](https://github.com/Drew-Lux/MLG_Project)
+[Stock Trend Prediction Website](https://github.com/ClarissaBierman/MLG382-Assignment-2)
+
+🌱 Currently Learning 
+
+Expo + React, Next.js
 
 <!--
 **ruan-jordaan/ruan-jordaan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
