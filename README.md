@@ -16,8 +16,11 @@ Frameworks: Node.js, .Net, Express.js
 📂 Projects
 
 [Events booking platform](https://github.com/Rivan-Maritz/WPR381_Booking_Website)
+
 [Inventory Management System](https://github.com/donspret/PRG-381)
+
 [Diabates Detection System](https://github.com/Drew-Lux/MLG_Project)
+
 [Stock Trend Prediction Website](https://github.com/ClarissaBierman/MLG382-Assignment-2)
 
 🌱 Currently Learning 
