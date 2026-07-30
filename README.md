@@ -25,7 +25,7 @@ Frameworks: Node.js, .Net, Express.js
 
 🌱 Currently Learning 
 
-Expo + React, Next.js
+React, Next.js
 
 CV:
 
