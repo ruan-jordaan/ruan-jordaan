@@ -26,7 +26,7 @@ Expo + React, Next.js
 
 CV:
 
-https://drive.google.com/file/d/1cN5v5M5Nl3p2xRLNxhDEf3FcDkg6ixSl/view?usp=drive_link
+(https://drive.google.com/file/d/1DGMnU4R23H3Fbk8G4IpeHr5lrDKixT9s/view?usp=drive_link)
 
 <!--
 **ruan-jordaan/ruan-jordaan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
