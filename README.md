@@ -28,6 +28,11 @@ CV:
 
 (https://drive.google.com/file/d/1DGMnU4R23H3Fbk8G4IpeHr5lrDKixT9s/view?usp=drive_link)
 
+Socials:
+(https://www.linkedin.com/in/ruan-jordaan-1166a4426/)
+
+
+
 <!--
 **ruan-jordaan/ruan-jordaan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
