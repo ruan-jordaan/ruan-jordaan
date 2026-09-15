@@ -29,7 +29,8 @@ React, Next.js
 
 CV:
 
-(https://drive.google.com/file/d/1DGMnU4R23H3Fbk8G4IpeHr5lrDKixT9s/view?usp=drive_link)
+(https://drive.google.com/file/d/1DGMnU4R23H3Fbk8G4IpeHr5lrDKixT9s/view?usp=sharing)
+
 
 Socials:
 
