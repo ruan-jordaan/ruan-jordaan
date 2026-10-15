@@ -23,6 +23,10 @@ Frameworks: Node.js, .Net, Express.js
 
 [Stock Trend Prediction Website](https://github.com/ClarissaBierman/MLG382-Assignment-2)
 
+[Drone Based 3D Modelling](https://github.com/ruan-jordaan/PRJ381_Drone_Modelling)
+
+[Service Management System](https://github.com/Drie-slimmies/CivicConnect)
+
 🌱 Currently Learning 
 
 React, Next.js
